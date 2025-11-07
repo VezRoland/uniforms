@@ -1,0 +1,20 @@
+{
+  "name": "@uniforms/api",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run index.ts",
+    "start": "bun run index.ts"
+  },
+  "dependencies": {
+    "@uniforms/db": "workspace:*",
+    "@uniforms/trpc": "workspace:*",
+    "@trpc/server": "^11.7.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5"
+  }
+}
